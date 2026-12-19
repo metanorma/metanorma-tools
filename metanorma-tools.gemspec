@@ -29,7 +29,7 @@ Gem::Specification.new do |spec|
   spec.executables = spec.files.grep(%r{\Aexe/}) { |f| File.basename(f) }
   spec.require_paths = ['lib']
 
-  spec.add_dependency "lutaml", "~> 0.12.0"
+  spec.add_dependency "lutaml", "~> 0.12.20"
   spec.add_dependency 'nokogiri'
   spec.add_dependency 'rubyzip', '~> 3.7'
   spec.add_dependency 'thor'
