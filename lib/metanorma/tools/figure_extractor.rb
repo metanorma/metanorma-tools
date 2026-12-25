@@ -140,7 +140,7 @@ module Metanorma
           temp_files = figure_objects.map { |figure_obj| figure_obj.to_file(temp_dir, prefix, metadata, retain_original_filenames) }
 
           puts "Creating ZIP archive: #{zip_filename}"
-          Zip::File.open(zip_path, Zip::File::CREATE) do |zipfile|
+          Zip::File.open(zip_path, create: true) do |zipfile|
             temp_files.each do |temp_file|
               filename = File.basename(temp_file)
               zipfile.add(filename, temp_file)
